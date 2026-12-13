@@ -8,6 +8,12 @@ An AI-assisted web design experiment inspired by the neon nightlife of Namba, Os
 
 The experience imagines how a traveler might spend the hours between the last train and the first morning departure. It combines Japanese cultural references, late-night dining, entertainment and transportation information with a distinctive visual identity.
 
+## 🎬 Project Demonstration
+
+[![Namba After Midnight - Video Demonstration](assets/youtube-thumbnail.png)](https://youtu.be/lOLXdW1SLOE)
+
+[Watch on YouTube — StudioRyuLLC](https://youtu.be/lOLXdW1SLOE)
+
 ## Features
 
 - Neon-inspired cityscape, warm amber and magenta accents, and dark backgrounds.
