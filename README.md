@@ -10,7 +10,7 @@ The experience imagines how a traveler might spend the hours between the last tr
 
 ## 🎬 Project Demonstration
 
-[![Namba After Midnight](assets/sr_nambaaftermidight_yt_thmb.png)](https://youtu.be/lOLXdW1SLOE)
+[![Namba After Midnight](namba-after-midnight/assets/sr_nambaaftermidight_yt_thmb.png)](https://youtu.be/lOLXdW1SLOE)
 
 [Watch on YouTube — StudioRyuLLC](https://youtu.be/lOLXdW1SLOE)
 
